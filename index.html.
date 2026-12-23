@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UNDER ICE — Ice Fishing Simulator</title>
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #eaf7ff;
+  background: #071b30;
+}
+
+header {
+  padding: 22px;
+  text-align: center;
+  background: #0c2944;
+  border-bottom: 1px solid #285477;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: bold;
+  letter-spacing: 5px;
+}
+
+nav {
+  margin-top: 16px;
+}
+
+nav a {
+  color: #b8d9ed;
+  text-decoration: none;
+  margin: 0 12px;
+}
+
+.hero {
+  min-height: 480px;
+  padding: 100px 20px;
+  text-align: center;
+  background:
+    linear-gradient(#071b3070, #071b30),
+    url("https://images.unsplash.com/photo-1517299321609-52687d1bc55a?auto=format&fit=crop&w=1600&q=80")
+    center/cover;
+}
+
+h1 {
+  font-size: clamp(42px, 8vw, 75px);
+  letter-spacing: 7px;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  font-size: 19px;
+  color: #c8e6f7;
+}
+
+.play {
+  display: inline-block;
+  margin-top: 28px;
+  padding: 17px 55px;
+  border-radius: 8px;
+  background: #2589c4;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.play:hover { background: #42a9e3; }
+
+section {
+  max-width: 950px;
+  margin: auto;
+  padding: 55px 20px;
+  text-align: center;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+  gap: 18px;
+}
+
+.card {
+  padding: 25px;
+  background: #102d48;
+  border: 1px solid #285477;
+  border-radius: 12px;
+}
+
+footer {
+  padding: 25px;
+  text-align: center;
+  background: #0c2944;
+  color: #9bbbd0;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">❄ UNDER ICE</div>
+  <nav>
+    <a href="#about">Об игре</a>
+    <a href="#features">Возможности</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>UNDER ICE</h1>
+  <p>Почувствуй атмосферу настоящей зимней рыбалки</p>
+  <a class="play" href="#game">СКОРО ИГРАТЬ</a>
+</div>
+
+<section id="about">
+  <h2>Об игре</h2>
+  <p>Исследуй зимние водоёмы, лови разные виды рыб,
+  улучшай снасти и собирай редкие трофеи.</p>
+</section>
+
+<section id="features">
+  <h2>Возможности</h2>
+  <div class="cards">
+    <div class="card">🎣<h3>Рыбалка</h3><p>Лови рыбу разных видов.</p></div>
+    <div class="card">🧊<h3>Зимний мир</h3><p>Атмосфера замёрзшего озера.</p></div>
+    <div class="card">🏆<h3>Трофеи</h3><p>Собирай свой улов.</p></div>
+  </div>
+</section>
+
+<section id="game">
+  <h2>Игра</h2>
+  <p>Игра скоро появится на сайте.</p>
+</section>
+
+<footer>
+  UNDER ICE © 2026
+</footer>
+
+</body>
+</html>
